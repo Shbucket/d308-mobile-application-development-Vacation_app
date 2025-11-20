@@ -11,6 +11,7 @@ import android.view.MenuInflater;
 import android.view.MenuItem;
 import android.view.View;
 
+
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import java.util.List;
 
@@ -80,13 +81,14 @@ public class VacationList extends AppCompatActivity {
         //manually adds sample vacations and excursions to db when user clicks My Sample
         if (item.getItemId() == R.id.mysample) {
             repository = new Repository(getApplication());
-            Vacation vacation = new Vacation(0, "Panama");
+            Vacation vacation = new Vacation(0, "Miami" ,"Mariott", "11/20/25", "11/21/25");
             repository.insert(vacation);
-            vacation = new Vacation(0, "China");
+            vacation = new Vacation(0, "Japan", "Hilton", "11/20/25", "11/21/25");
             repository.insert(vacation);
             Excursion excursion = new Excursion(0, "Cycling", 1);
             repository.insert(excursion);
-            excursion = new Excursion(0, "Wine Tasting", 1);
+            excursion = new Excursion(0, "Range Day", 1);
+
             repository.insert(excursion);
             return true;
         }
