@@ -85,9 +85,9 @@ public class VacationList extends AppCompatActivity {
             repository.insert(vacation);
             vacation = new Vacation(0, "Japan", "Hilton", "11/20/25", "11/21/25");
             repository.insert(vacation);
-            Excursion excursion = new Excursion(0, "Cycling", 1);
+            Excursion excursion = new Excursion(0, "Cycling", 1, "11/05/25");
             repository.insert(excursion);
-            excursion = new Excursion(0, "Range Day", 1);
+            excursion = new Excursion(0, "Range Day", 1, "11/05/25");
 
             repository.insert(excursion);
             return true;
